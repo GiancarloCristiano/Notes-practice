@@ -1,0 +1,32 @@
+# ==============================
+# Node.js / npm
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ==============================
+# Nest backend
+# ==============================
+dist/
+.env
+*.tsbuildinfo
+
+# ==============================
+# React frontend
+# ==============================
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# ==============================
+# Mac / Linux / Windows
+# ==============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
